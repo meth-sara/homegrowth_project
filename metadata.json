@@ -1,0 +1,8 @@
+
+{
+  "name": "GedaraWaga - Home Garden Assistant",
+  "description": "A high-end urban farming and plant care assistant featuring 3D garden planning, AI-powered plant disease diagnosis, and a community marketplace.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
